@@ -1,0 +1,378 @@
+{
+  "rooms": [
+    {
+      "id": "sante",
+      "icon": "heart-pulse",
+      "fr": "Santé",
+      "en": "Health"
+    },
+    {
+      "id": "espace",
+      "icon": "orbit",
+      "fr": "Espace",
+      "en": "Space"
+    },
+    {
+      "id": "numerique",
+      "icon": "cpu",
+      "fr": "Numérique & sciences",
+      "en": "Digital & science"
+    },
+    {
+      "id": "energie",
+      "icon": "leaf",
+      "fr": "Énergie & climat",
+      "en": "Energy & climate"
+    },
+    {
+      "id": "mobilite",
+      "icon": "train-front",
+      "fr": "Mobilité",
+      "en": "Mobility"
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "iphone",
+      "year": 2007,
+      "room": "numerique",
+      "icon": "smartphone",
+      "future": false,
+      "image": "images/expos/iphone.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Le smartphone tactile",
+        "en": "The touchscreen smartphone"
+      },
+      "text": {
+        "fr": "Présenté en 2007, le premier iPhone popularise le téléphone-ordinateur de poche. En quelques années, la moitié de l’humanité a Internet dans sa main.",
+        "en": "Unveiled in 2007, the first iPhone made the pocket phone-computer mainstream. Within a few years, half of humanity had the Internet in their hand."
+      }
+    },
+    {
+      "id": "tgv",
+      "year": 2007,
+      "room": "mobilite",
+      "icon": "gauge",
+      "future": false,
+      "image": "images/expos/tgv.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Record du monde de vitesse sur rail",
+        "en": "World rail speed record"
+      },
+      "text": {
+        "fr": "Le 3 avril 2007, une rame TGV atteint 574,8 km/h sur la LGV Est européenne : record pour un train sur rail classique.",
+        "en": "On 3 April 2007, a TGV trainset reached 574.8 km/h on the LGV Est: the record for a conventional train."
+      }
+    },
+    {
+      "id": "higgs",
+      "year": 2012,
+      "room": "numerique",
+      "icon": "atom",
+      "future": false,
+      "image": "images/expos/higgs.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Le boson de Higgs",
+        "en": "The Higgs boson"
+      },
+      "text": {
+        "fr": "Au CERN, des milliers de chercheurs confirment l’existence de la particule qui donne leur masse aux autres, prédite près de 50 ans plus tôt.",
+        "en": "At CERN, thousands of researchers confirm the particle that gives others their mass, predicted almost 50 years earlier."
+      }
+    },
+    {
+      "id": "crispr",
+      "year": 2012,
+      "room": "sante",
+      "icon": "dna",
+      "future": false,
+      "image": "images/expos/crispr.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "CRISPR, les ciseaux génétiques",
+        "en": "CRISPR, the genetic scissors"
+      },
+      "text": {
+        "fr": "Emmanuelle Charpentier et Jennifer Doudna décrivent un outil pour modifier l’ADN avec précision. Prix Nobel de chimie 2020.",
+        "en": "Emmanuelle Charpentier and Jennifer Doudna describe a tool to edit DNA precisely. Nobel Prize in Chemistry 2020."
+      }
+    },
+    {
+      "id": "philae",
+      "year": 2014,
+      "room": "espace",
+      "icon": "satellite",
+      "future": false,
+      "image": "images/expos/philae.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Philae se pose sur une comète",
+        "en": "Philae lands on a comet"
+      },
+      "text": {
+        "fr": "Après dix ans de voyage à bord de Rosetta, le petit robot européen se pose sur la comète 67P : une première.",
+        "en": "After ten years aboard Rosetta, the small European lander touches down on comet 67P: a first."
+      }
+    },
+    {
+      "id": "ligo",
+      "year": 2015,
+      "room": "espace",
+      "icon": "audio-waveform",
+      "future": false,
+      "image": "images/expos/ligo.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Les ondes gravitationnelles",
+        "en": "Gravitational waves"
+      },
+      "text": {
+        "fr": "Les détecteurs LIGO captent les « vagues » de l’espace-temps produites par la fusion de deux trous noirs, cent ans après la prédiction d’Einstein.",
+        "en": "The LIGO detectors catch “ripples” in spacetime from two merging black holes, a century after Einstein predicted them."
+      }
+    },
+    {
+      "id": "fusee",
+      "year": 2015,
+      "room": "espace",
+      "icon": "rocket",
+      "future": false,
+      "image": "images/expos/fusee.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "La fusée qui revient se poser",
+        "en": "The rocket that lands itself"
+      },
+      "text": {
+        "fr": "Pour la première fois, le premier étage d’une fusée orbitale revient se poser à la verticale. Réutiliser les fusées fait chuter le coût de l’accès à l’espace.",
+        "en": "For the first time, an orbital rocket’s first stage lands upright. Reusing rockets sharply cuts the cost of reaching space."
+      }
+    },
+    {
+      "id": "trounoir",
+      "year": 2019,
+      "room": "espace",
+      "icon": "aperture",
+      "future": false,
+      "image": "images/expos/trounoir.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "La première image d’un trou noir",
+        "en": "The first image of a black hole"
+      },
+      "text": {
+        "fr": "Huit radiotélescopes reliés à travers la planète forment un « télescope de la taille de la Terre » et photographient l’ombre du trou noir de M87.",
+        "en": "Eight radio telescopes linked across the planet form an “Earth-sized telescope” and capture the shadow of M87’s black hole."
+      }
+    },
+    {
+      "id": "arnm",
+      "year": 2020,
+      "room": "sante",
+      "icon": "syringe",
+      "future": false,
+      "image": "images/expos/arnm.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Les vaccins à ARN messager",
+        "en": "Messenger RNA vaccines"
+      },
+      "text": {
+        "fr": "Moins d’un an après le début de la pandémie de Covid-19, les premiers vaccins à ARNm sont autorisés. Une prouesse de la recherche mondiale.",
+        "en": "Less than a year after the Covid-19 pandemic began, the first mRNA vaccines are authorised. A feat of global research."
+      }
+    },
+    {
+      "id": "alphafold",
+      "year": 2020,
+      "room": "sante",
+      "icon": "microscope",
+      "future": false,
+      "image": "images/expos/alphafold.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "L’IA qui prédit les protéines",
+        "en": "The AI that predicts proteins"
+      },
+      "text": {
+        "fr": "AlphaFold prédit la forme 3D des protéines avec une précision inédite, un casse-tête de biologie vieux de 50 ans. Prix Nobel de chimie 2024.",
+        "en": "AlphaFold predicts the 3D shape of proteins with unprecedented accuracy, a 50-year-old biology puzzle. Nobel Prize in Chemistry 2024."
+      }
+    },
+    {
+      "id": "webb",
+      "year": 2021,
+      "room": "espace",
+      "icon": "telescope",
+      "future": false,
+      "image": "images/expos/webb.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Le télescope James Webb",
+        "en": "The James Webb telescope"
+      },
+      "text": {
+        "fr": "Lancé le 25 décembre 2021 depuis Kourou, en Guyane, il observe les premières galaxies de l’Univers en infrarouge.",
+        "en": "Launched on 25 December 2021 from Kourou, French Guiana, it observes the Universe’s first galaxies in infrared."
+      }
+    },
+    {
+      "id": "fusion",
+      "year": 2022,
+      "room": "energie",
+      "icon": "zap",
+      "future": false,
+      "image": "images/expos/fusion.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "L’ignition de la fusion nucléaire",
+        "en": "Nuclear fusion ignition"
+      },
+      "text": {
+        "fr": "En décembre 2022, une expérience de fusion produit pour la première fois plus d’énergie que celle apportée par les lasers au combustible.",
+        "en": "In December 2022, a fusion experiment produces more energy than the lasers delivered to the fuel, for the first time."
+      }
+    },
+    {
+      "id": "dart",
+      "year": 2022,
+      "room": "espace",
+      "icon": "shield",
+      "future": false,
+      "image": "images/expos/dart.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Dévier un astéroïde",
+        "en": "Deflecting an asteroid"
+      },
+      "text": {
+        "fr": "La sonde DART percute volontairement l’astéroïde Dimorphos et modifie son orbite : la défense planétaire devient réalité.",
+        "en": "The DART probe deliberately hits the asteroid Dimorphos and changes its orbit: planetary defence becomes real."
+      }
+    },
+    {
+      "id": "frontiere",
+      "year": 2031,
+      "room": "mobilite",
+      "icon": "id-card",
+      "future": true,
+      "image": "images/expos/frontiere.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "La frontière sans file d’attente",
+        "en": "The queue-free border"
+      },
+      "text": {
+        "fr": "Souvenir du futur : les contrôles se font pendant que la voiture roule vers la navette. Plus personne n’attend au terminal.",
+        "en": "Memory of the future: checks happen while the car drives to the shuttle. Nobody waits at the terminal anymore."
+      }
+    },
+    {
+      "id": "batterie",
+      "year": 2034,
+      "room": "energie",
+      "icon": "battery-charging",
+      "future": true,
+      "image": "images/expos/batterie.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "La batterie 100 % recyclable",
+        "en": "The 100% recyclable battery"
+      },
+      "text": {
+        "fr": "Souvenir du futur : une batterie au sodium, sans métaux rares, dont chaque composant est réutilisé à l’infini.",
+        "en": "Memory of the future: a sodium battery with no rare metals, every part of it reused endlessly."
+      }
+    },
+    {
+      "id": "recif",
+      "year": 2038,
+      "room": "energie",
+      "icon": "fish",
+      "future": true,
+      "image": "images/expos/recif.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Le grand récif régénéré",
+        "en": "The regenerated great reef"
+      },
+      "text": {
+        "fr": "Souvenir du futur : des coraux résistants à la chaleur, replantés par des milliers de bénévoles, font revivre des récifs entiers.",
+        "en": "Memory of the future: heat-resistant corals, replanted by thousands of volunteers, bring entire reefs back to life."
+      }
+    },
+    {
+      "id": "lune",
+      "year": 2041,
+      "room": "espace",
+      "icon": "moon-star",
+      "future": true,
+      "image": "images/expos/lune.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Le premier village lunaire",
+        "en": "The first lunar village"
+      },
+      "text": {
+        "fr": "Souvenir du futur : une base scientifique internationale accueille chercheuses et chercheurs de 30 pays au pôle Sud de la Lune.",
+        "en": "Memory of the future: an international science base hosts researchers from 30 countries at the Moon’s south pole."
+      }
+    },
+    {
+      "id": "traducteur",
+      "year": 2044,
+      "room": "numerique",
+      "icon": "languages",
+      "future": true,
+      "image": "images/expos/traducteur.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "Le traducteur universel hors ligne",
+        "en": "The offline universal translator"
+      },
+      "text": {
+        "fr": "Souvenir du futur : une IA tient dans une oreillette et traduit 200 langues sans réseau… même au fond d’un tunnel.",
+        "en": "Memory of the future: an AI fits in an earbud and translates 200 languages without a network… even deep in a tunnel."
+      }
+    },
+    {
+      "id": "europe4h",
+      "year": 2046,
+      "room": "mobilite",
+      "icon": "train-front",
+      "future": true,
+      "image": "images/expos/europe4h.svg",
+      "photo": null,
+      "credit": null,
+      "title": {
+        "fr": "L’Europe en 4 heures, bas carbone",
+        "en": "Europe in 4 hours, low carbon"
+      },
+      "text": {
+        "fr": "Souvenir du futur : un réseau de trains rapides relie les grandes capitales européennes en moins de 4 heures, sans avion.",
+        "en": "Memory of the future: a fast rail network links Europe’s major capitals in under 4 hours, no plane needed."
+      }
+    }
+  ]
+}

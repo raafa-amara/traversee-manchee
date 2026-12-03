@@ -1,0 +1,14 @@
+{
+  "name": "traversee-sous-la-manche",
+  "version": "1.0.0",
+  "description": "Nuit de l'Info 2026 — Défi Getlink Eurotunnel : mode « Traversée sous la Manche » (hors connexion, événements, activités familiales bilingues)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "slow": "node server.js --slow"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Musée du Futur — 2006 → 2046",
+  "short_name": "Musée du Futur",
+  "description": "Le musée des réussites de l'Humanité, utilisable même sans réseau sous la Manche.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b111a",
+  "theme_color": "#0a4da2",
+  "lang": "fr",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
